@@ -197,6 +197,9 @@ description: ANTNUM 螞蟻充值海外抖音儲值、B站電池、快手快幣�
 <a href="douyin-2026.html" class="article-item">
 <span class="article-item-title">2026海外抖音充值全攻略：PayPal与海外银行卡直充平台对比及防坑指南 - AntNum</span>
 <span class="article-arrow">閱讀 →</span>
+<a href="bzhan-dianchi1.html" class="article-item">
+<span class="article-item-title">B 站电池 UID 直充教程｜怎么用电池给 UP 主充电，海外充值方案</span>
+<span class="article-arrow">閱讀 →</span>
 
 </div>
 
