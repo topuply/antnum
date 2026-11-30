@@ -39,7 +39,7 @@ keywords:
 - [B 站充值怎么更划算？海外用户实测 AntNum 蚂蚁充值 UID 直充攻略](bzhan-pianyi.md)
 - [马来西亚、新加坡、美国、加拿大、意大利怎么给快手充值？海外快币充值攻略](quanqiu-kuaibi.md)
 - [小红书海外充值｜薯币充值实测攻略，海外创作者充值避坑-ANTNUM海外代充](xiaohongshu-haiwai.md)
-- [bilibili 充電是什麼｜台灣用戶B站電池、B幣儲值攻略-ANTNUM](bzhanchongdian.md)
+- [B 站电池 UID 直充教程｜怎么用电池给 UP 主充电，海外充值方案](bzhan-dianchi1.md)
 - [小红书薯币直充实操攻略｜海外用户查找小红书号、充值防风控教程](xiaohongshuhao.md)
 
 ## 手遊專區攻略
