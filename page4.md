@@ -200,6 +200,9 @@ description: ANTNUM 螞蟻充值海外抖音儲值、B站電池、快手快幣�
 <a href="bzhan-dianchi1.html" class="article-item">
 <span class="article-item-title">B 站电池 UID 直充教程｜怎么用电池给 UP 主充电，海外充值方案</span>
 <span class="article-arrow">閱讀 →</span>
+<a href="kelakela-hongdou.html" class="article-item">
+<span class="article-item-title">海外克拉克拉红豆充值｜克拉 ID 直充教程，解决海外支付难题</span>
+<span class="article-arrow">閱讀 →</span>
 
 </div>
 
