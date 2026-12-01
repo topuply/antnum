@@ -35,7 +35,7 @@ keywords:
 - [大陸抖音儲值怎麼充？台灣用戶螞蟻儲值、抖音幣、抖音鑽石充值完整教學](douyinbi.md)
 
 ## 影音/社群平台儲值教學
-- [B 币充值实测｜海外 B 站储值，B 币与电池充值方式区分-ANTNUM海外充值](bbi-chongzhi.md)
+- [海外克拉克拉红豆充值｜克拉 ID 直充教程，解决海外支付难题](kelakela-hongdou.md)
 - [B 站充值怎么更划算？海外用户实测 AntNum 蚂蚁充值 UID 直充攻略](bzhan-pianyi.md)
 - [马来西亚、新加坡、美国、加拿大、意大利怎么给快手充值？海外快币充值攻略](quanqiu-kuaibi.md)
 - [小红书海外充值｜薯币充值实测攻略，海外创作者充值避坑-ANTNUM海外代充](xiaohongshu-haiwai.md)
