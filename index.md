@@ -36,7 +36,7 @@ keywords:
 
 ## 影音/社群平台儲值教學
 - [海外克拉克拉红豆充值｜克拉 ID 直充教程，解决海外支付难题](kelakela-hongdou.md)
-- [B 站充值怎么更划算？海外用户实测 AntNum 蚂蚁充值 UID 直充攻略](bzhan-pianyi.md)
+- [小红书充值海外用户真实体验｜薯币充值避坑与 ANTNUM 实测分享](xiaohongshu-haiwai-tiyang.md)
 - [马来西亚、新加坡、美国、加拿大、意大利怎么给快手充值？海外快币充值攻略](quanqiu-kuaibi.md)
 - [小红书海外充值｜薯币充值实测攻略，海外创作者充值避坑-ANTNUM海外代充](xiaohongshu-haiwai.md)
 - [B 站电池 UID 直充教程｜怎么用电池给 UP 主充电，海外充值方案](bzhan-dianchi1.md)
