@@ -203,6 +203,9 @@ description: ANTNUM 螞蟻充值海外抖音儲值、B站電池、快手快幣�
 <a href="kelakela-hongdou.html" class="article-item">
 <span class="article-item-title">海外克拉克拉红豆充值｜克拉 ID 直充教程，解决海外支付难题</span>
 <span class="article-arrow">閱讀 →</span>
+<a href="xiaohongshu-haiwai-tiyang.html" class="article-item">
+<span class="article-item-title">小红书充值海外用户真实体验｜薯币充值避坑与 ANTNUM 实测分享</span>
+<span class="article-arrow">閱讀 →</span>
 
 </div>
 
