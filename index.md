@@ -32,7 +32,7 @@ keywords:
 - [抖音钻石充值到底是什么？聊聊抖币改名之后，账号显示差异和充值避坑](douyinzuanshi-chongzhi.md)
 - [2026海外抖音充值全攻略：PayPal与海外银行卡直充平台对比及防坑指南 - AntNum](douyin-2026.md)
 - [身在海外想要抖音充值优惠，ANTNUM 的每日特惠能选吗？](douyin-youhui.md)
-- [大陸抖音儲值怎麼充？台灣用戶螞蟻儲值、抖音幣、抖音鑽石充值完整教學](douyinbi.md)
+- [海外给抖音充值总是失败？先按这几个问题排查，再谈去哪充](douyin-haiwai-jiejue.md)
 
 ## 影音/社群平台儲值教學
 - [海外克拉克拉红豆充值｜克拉 ID 直充教程，解决海外支付难题](kelakela-hongdou.md)
