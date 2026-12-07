@@ -27,7 +27,7 @@ keywords:
 👉 [前往海外充值完整攻略(支持翻页)](page1.md)
 # 文章分類列表
 ## 直播類儲值教學
-- [抖音嘉年华即将来临，抖音充值优惠的方式有没有？](douyin-pianyi.md)
+- [海外抖音充值平台靠谱吗？我把 ANTNUM 从下单到到账走了一遍](douyin-trust-review.md)
 - [海外抖音充值一直支付失败？多年海外居住玩家实测可行方案](haiwai-douyin.md)
 - [抖音钻石充值到底是什么？聊聊抖币改名之后，账号显示差异和充值避坑](douyinzuanshi-chongzhi.md)
 - [2026海外抖音充值全攻略：PayPal与海外银行卡直充平台对比及防坑指南 - AntNum](douyin-2026.md)
