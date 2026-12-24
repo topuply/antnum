@@ -30,6 +30,7 @@ keywords:
 ## 📚 文章分類列表
 
 ### 🔴 直播類儲值教學
+- [2026最新海外抖音（Douyin）抖币充值避坑指南：苹果/安卓官方直充与防封号实操](gh7_antnum_douyin_2026.md)
 - [2026 海外抖音充值全攻略：海外华人如何安全、低成本快速储值？](douyin-2026-safe-topup.md)
 - [海外抖音充值平台靠谱吗？我把 ANTNUM 从下单到到账走了一遍](douyin-trust-review.md)
 - [海外抖音充值一直支付失败？多年海外居住玩家实测可行方案](haiwai-douyin.md)
